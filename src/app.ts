@@ -17,7 +17,7 @@ app.get("/", (req: Request, res: Response) => {
     });
 });
 
-app.use("/api/generate-sequence", async (req, res, next) => {
+app.post("/api/generate-sequence", async (req, res, next) => {
     try {
         const input: GenerateSequenceInput = generateSequenceSchema.parse(req.body);
 
